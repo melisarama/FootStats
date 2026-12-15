@@ -1,0 +1,64 @@
+
+
+.stats-hero {
+    background: linear-gradient(
+        120deg,
+        #09152d 0%,
+        #123e8c 100%
+    );
+    color: white;
+    padding: 52px 0;
+}
+
+.stats-hero-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+}
+
+
+.stats-content {
+    background: #f2f5fa;
+}
+
+
+.position-grid {
+    display: grid;
+    grid-template-columns: 1.45fr repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 22px;
+}
+
+
+.lower-grid {
+    grid-template-columns: 1.25fr .75fr;
+}
+
+
+.panel {
+    background: white;
+    border: 1px solid #dde4ef;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+
+@media (max-width: 850px) {
+    .position-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid,
+    .lower-grid {
+        grid-template-columns: 1fr;
+    }
+}

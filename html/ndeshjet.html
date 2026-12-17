@@ -22,3 +22,19 @@
         </ul></nav>
       </div>
     </header>
+     <main>
+      <section class="page-banner"><div class="container"><p class="eyebrow">Kalendari</p><h1>Ndeshjet dhe biletat</h1><p>Zgjidh ndeshjen dhe rezervoni një biletë në mënyrë demonstrative.</p></div></section>
+      <section class="section container">
+        <article class="card">
+          <h2>Rezervo biletat</h2>
+          <form id="booking">
+            <div class="field"><label for="match">Ndeshja</label><select id="match"><option>Drita FC — KF Prishtina</option><option>Drita FC — FC Ballkani</option><option>Drita FC — KF Llapi</option></select></div>
+            <div class="field"><label for="ticket">Bileta</label><select id="ticket"><option value="10">Tribuna veriore — 10 €</option><option value="15">Tribuna jugore — 15 €</option><option value="25">Sektori VIP — 25 €</option></select></div>
+            <div class="field"><label for="quantity">Sasia</label><input id="quantity" type="number" value="1" min="1" max="6"></div>
+            <p>Totali: <strong id="total">10.00 €</strong></p>
+            <button type="submit">Rezervo</button>
+            <p class="feedback" role="status" id="booking-feedback"></p>
+          </form>
+        </article>
+      </section>
+    </main>

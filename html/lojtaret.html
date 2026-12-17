@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lojtarët | FC Drita</title>
+  <link rel="stylesheet" href="lojtaret.css">
+  <script src="lojtaret.js" defer></script>
+</head>
+<body class="drita-page">
+  <main class="drita-squad">
+    <header class="drita-header">
+      <a href="index.html" class="drita-back">← Ballina</a>
+      <p class="drita-season">FC DRITA · 2026/27</p>
+      <h1>Skuadra</h1>
+      <p>Kliko mbi një lojtar për të lexuar profilin dhe historinë e tij.</p>
+    </header>
+    <div class="drita-filters" aria-label="Filtro lojtarët sipas pozitës">
+      <button type="button" data-filter="Të gjithë" aria-pressed="true">Të gjithë</button>
+      <button type="button" data-filter="Portier" aria-pressed="false">Portierët</button>
+      <button type="button" data-filter="Mbrojtës" aria-pressed="false">Mbrojtësit</button>
+      <button type="button" data-filter="Mesfushor" aria-pressed="false">Mesfushorët</button>
+      <button type="button" data-filter="Sulmues" aria-pressed="false">Sulmuesit</button>
+    </div>
+    <div id="drita-players" class="drita-grid"></div>
+    <footer class="drita-footer">
+      Të dhënat e sezonit 2026/27, kontrolluar më 17.12.2026.
+      <a href="https://www.uefa.com/nationalassociations/teams/2608290/squad/" target="_blank" rel="noopener noreferrer">Burimi i skuadrës: UEFA</a>.
+      Përditësimet zyrtare të klubit mund të ndryshojnë listën.
+    </footer>
+  </main>
+  <dialog id="drita-profile" class="drita-profile" aria-labelledby="drita-name">
+    <form method="dialog"><button class="drita-close" aria-label="Mbyll profilin">×</button></form>
+    <div id="drita-profile-photo" class="drita-photo drita-profile-photo"></div>
+    <div class="drita-profile-content">
+      <p id="drita-position" class="drita-season"></p>
+      <h2 id="drita-name"></h2>
+      <dl class="drita-facts">
+        <div><dt>Numri</dt><dd id="drita-number"></dd></div>
+        <div><dt>Mosha</dt><dd id="drita-age"></dd></div>
+        <div><dt>Shtetësia sportive</dt><dd id="drita-country"></dd></div>
+      </dl>
+      <h3>Historia e karrierës</h3>
+      <p id="drita-bio"></p>
+      <a id="drita-source" target="_blank" rel="noopener noreferrer">Burimi i informacionit ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

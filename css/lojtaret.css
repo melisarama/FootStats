@@ -1,0 +1,41 @@
+.drita-page { margin: 0; background: #f4f7fb; }
+.drita-squad, .drita-profile { font-family: Arial, sans-serif; color: #102447; }
+.drita-squad *, .drita-profile * { box-sizing: border-box; }
+.drita-squad { max-width: 1180px; padding: 32px 22px; margin: 0 auto; }
+.drita-header { background: #0b3270; color: white; padding: 36px; border-radius: 18px; }
+.drita-back { color: white; text-decoration: none; display: inline-block; margin-bottom: 30px; }
+.drita-season { font-weight: bold; letter-spacing: 1px; font-size: 13px; color: #397eda; margin: 0 0 8px; }
+.drita-header .drita-season { color: #a8d4ff; }
+.drita-header h1 { font-size: clamp(36px, 8vw, 60px); margin: 0; }
+.drita-header p:last-child { margin-bottom: 0; line-height: 1.5; }
+.drita-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+.drita-filters button { color: #123c79; border: 1px solid #c4d6ed; background: white; padding: 11px 17px; border-radius: 30px; cursor: pointer; font: inherit; }
+.drita-filters button[aria-pressed="true"] { color: white; background: #0b3270; border-color: #0b3270; }
+.drita-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; }
+.drita-card { position: relative; display: block; overflow: hidden; width: 100%; padding: 0; border: 1px solid #dce5f0; border-radius: 14px; background: white; color: #102447; text-align: left; font: inherit; cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.drita-card:hover { transform: translateY(-4px); box-shadow: 0 9px 22px #143e7720; }
+.drita-card:focus-visible, .drita-filters button:focus-visible, .drita-close:focus-visible { outline: 3px solid #1774d7; outline-offset: 3px; }
+.drita-photo { position: relative; display: grid; place-items: center; overflow: hidden; aspect-ratio: 4 / 3; background: linear-gradient(145deg, #e6f2ff, #bfd8f3); color: #39659a; }
+.drita-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.drita-initials { font-size: 48px; font-weight: bold; }
+.drita-shirt-number { position: absolute; top: 12px; left: 12px; min-width: 40px; background: #0b3270; color: white; border-radius: 8px; padding: 8px; text-align: center; font-weight: bold; }
+.drita-card-text { display: block; padding: 16px; }
+.drita-card-text strong { display: block; font-size: 18px; margin-bottom: 6px; }
+.drita-card-text small { display: block; color: #566a85; font-size: 14px; }
+.drita-card-text .drita-more { display: block; margin-top: 15px; font-size: 14px; color: #165eb9; font-weight: bold; }
+.drita-footer { margin-top: 30px; color: #566a85; font-size: 13px; line-height: 1.6; }
+.drita-footer a, .drita-profile a { color: #165eb9; }
+.drita-profile { width: min(510px, calc(100% - 30px)); max-height: 90vh; overflow-y: auto; padding: 0; border: 0; border-radius: 18px; box-shadow: 0 20px 60px #142b5866; }
+.drita-profile::backdrop { background: #071833b8; }
+.drita-profile form { margin: 0; }
+.drita-close { position: absolute; z-index: 2; top: 10px; right: 10px; border: 0; border-radius: 50%; width: 38px; height: 38px; background: white; color: #102447; font-size: 26px; cursor: pointer; }
+.drita-profile-photo { aspect-ratio: 2 / 1; }
+.drita-profile-content { padding: 25px; }
+.drita-profile h2 { margin: 0 0 18px; font-size: 30px; }
+.drita-profile h3 { margin: 22px 0 8px; }
+.drita-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; }
+.drita-facts div { background: #f2f6fc; padding: 10px; border-radius: 9px; }
+.drita-facts dt { font-size: 12px; color: #566a85; margin-bottom: 6px; }
+.drita-facts dd { margin: 0; font-size: 16px; font-weight: bold; overflow-wrap: anywhere; }
+#drita-bio { line-height: 1.65; }
+@media (max-width: 480px) { .drita-squad { padding: 18px 12px; } .drita-header { padding: 25px; } .drita-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .drita-card-text { padding: 12px; } .drita-card-text strong { font-size: 15px; } .drita-profile-content { padding: 20px; } }

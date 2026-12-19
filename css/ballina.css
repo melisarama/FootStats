@@ -12,7 +12,7 @@
 .buton-transparent span { transition:transform .2s; display:inline-block; }
 .buton-transparent:hover { transform:translateX(4px); }
 .shenja-hyrjes { width:400px; height:400px; border:1px solid rgba(255,255,255,.25); border-radius:50%; background:rgba(5,14,34,.64); backdrop-filter:blur(7px); display:flex; flex-direction:column; align-items:center; justify-content:center; text-transform:uppercase; }
-.shenja-hyrjes img { width:270px; height:270px; margin-bottom:6px; border-radius:50%; }
+.shenja-hyrjes img { width:270px; height:300px; }
 .shenja-hyrjes strong { font-size:22px; }
 .shenja-hyrjes span { color:#91b7ff; font-size:12px; letter-spacing:3px; }
 
@@ -22,3 +22,87 @@
 .rrjeta-statistika article:last-child { border:0; }
 .rrjeta-statistika strong { color:#123e8c; font-size:34px; line-height:1; }
 .rrjeta-statistika span { color:#69748a; font-size:13px; margin-top:8px; }
+
+.seksioni-historia {background: #fff; padding: 90px 0;}
+.rrjeta-historia {display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px; align-items: center;}
+.media-historia { position: relative; min-width: 0;}
+.media-historia img {display: block; position: relative; z-index: 1; width: 100%; height: 420px; object-fit: cover;}
+.media-historia::before {content: "";  position: absolute; left: -18px; bottom: -18px; width: 70%; height: 70%; border: 5px solid #123e8c; z-index: 0;}
+.teksti-historia {min-width: 0;}
+.dark { color: #123e8c;}
+.teksti-historia h2 {font-size: 48px; text-transform: uppercase; line-height: .98; color: #172338; margin: 20px 0;}
+.teksti-historia > p:not(.eyebrow) {color: #647087; max-width: 480px; line-height: 1.7;}
+.lidhjet-historia { display: flex; gap: 28px; margin-top: 28px;}
+.lidhjet-historia a { color: #123e8c; font-weight: bold; text-decoration: none;}
+
+/* PER TELEFONA */
+@media (max-width: 768px) {
+    .rrjeta-historia {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .media-historia img {
+        height: 300px;
+    }
+
+    .teksti-historia h2 {
+        font-size: 36px;
+    }
+}
+
+
+/* POZITA E DRITES */
+
+.seksioni-pozita { background:#f5f7fb; padding:90px 0; }
+.faqosja-pozita { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+.teksti-pozita .eyebrow { font-size:48px; font-weight:800; line-height:1.05; letter-spacing:0; text-transform:uppercase; color:#172338; margin:18px 0; }.teksti-pozita h2 { font-size:48px; line-height:1.05; text-transform:uppercase; color:#172338; margin:18px 0; }
+.teksti-pozita > p:not(.eyebrow) { color:#647087; max-width:430px; line-height:1.7; margin-bottom:28px; }
+.karta-pozita { background:#fff; border:1px solid #e2e7ef; box-shadow:0 12px 35px rgba(15,35,65,.06); }
+.karta-krye { background:#101d35; color:#fff; padding:20px 28px; display:flex; justify-content:space-between; font-size:11px; letter-spacing:1.5px; }
+.pozita-info { display:flex; align-items:center; gap:25px; padding:35px 28px; background:#edf3ff; }
+.numri-pozites { font-size:58px; font-weight:800; color:#123e8c; }
+.emri-ekipit h3 { font-size:25px; color:#172338; margin:0 0 5px; }
+.emri-ekipit p { color:#647087; margin:0; font-size:14px; }
+.ndarja-pozites { height:1px; background:#e5e9ef; }
+.statistikat-pozites { display:grid; grid-template-columns:repeat(3,1fr); padding:28px; }
+.statistikat-pozites div { display:flex; flex-direction:column; gap:9px; border-right:1px solid #e5e9ef; padding-left:18px; }
+.statistikat-pozites div:first-child { padding-left:0; }
+.statistikat-pozites div:last-child { border:none; }
+.statistikat-pozites span { font-size:11px; color:#7b8799; text-transform:uppercase; letter-spacing:1px; }
+.statistikat-pozites strong { font-size:27px; color:#123e8c; }
+
+
+@media (max-width:768px) {
+    .faqosja-pozita { grid-template-columns:1fr; gap:35px; }
+    .teksti-pozita h2 { font-size:36px; }
+    .numri-pozites { font-size:45px; }
+}
+
+
+/* LAJMET E FUNDIT */
+
+.seksioni-lajme { background:#f3f5f9; padding:90px 0; }
+.titulli-seksioni { display:flex; justify-content:space-between; align-items:end; margin-bottom:45px; }
+.titulli-seksioni h2 { font-size:48px; color:#172338; text-transform:uppercase; margin:15px 0 0; }
+.rrjeta-lajme { display:grid; grid-template-columns:1fr; }
+.lajmi-veqante { display:grid; grid-template-columns:1fr 1fr; background:#fff; }
+.art-lajmi { min-height:420px; background:linear-gradient(135deg,#123e8c,#101d35); display:flex; align-items:end; padding:30px; }
+.art-lajmi span { color:#fff; font-size:13px; letter-spacing:2px; text-transform:uppercase; }
+.teksti-lajmi { padding:45px; }
+.teksti-lajmi .tag { display:inline-block; background:#edf3ff; color:#123e8c; padding:9px 13px; font-weight:bold; margin-right:10px; }
+.teksti-lajmi time { color:#8993a3; font-size:13px; }
+.teksti-lajmi h3 { font-size:30px; line-height:1.25; color:#172338; margin:30px 0 15px; }
+.teksti-lajmi p { color:#647087; line-height:1.7; margin-bottom:25px; }
+.teksti-lajmi a { color:#123e8c; font-weight:bold; text-decoration:none; }
+.teksti-lajmi a:hover { text-decoration:underline; }
+
+@media (max-width:768px) {
+    .titulli-seksioni { align-items:flex-start; flex-direction:column; gap:20px; }
+    .titulli-seksioni h2 { font-size:36px; }
+    .lajmi-veqante { grid-template-columns:1fr; }
+    .art-lajmi { min-height:250px; }
+    .teksti-lajmi { padding:28px; }
+    .teksti-lajmi h3 { font-size:24px; }
+}
+

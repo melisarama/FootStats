@@ -106,3 +106,19 @@ body {
 #booking button[type="submit"]:hover {
   background: #0b2d66;
 }
+
+
+
+.site-header .container {
+  width: 92%;
+  max-width: 1120px;
+  padding: 0;
+}
+
+.site-header .header-inner {
+  padding: 18px 0;
+}
+
+.site-header nav ul {
+  gap: 14px;
+}

@@ -1,0 +1,85 @@
+/* ==========================================================
+   LAJMET | Drita FC (lajmet.html)
+   Struktura: lajmi kryesor | vijë ndarëse | 3 lajme anësore
+   ========================================================== */
+
+
+/* ---------- 1. Ndryshoret ---------- */
+.lajmet-section {
+    --blu: #123e8c;                 /* blu kryesore */
+    --blu-hapur: #1d5fd1;           /* blu e çelët (gradient) */
+    --nata: #10182b;                /* titujt */
+    --tekst: #334155;               /* teksti i lajmit kryesor */
+    --tekst-zbehtë: #475569;        /* teksti i kartave anësore */
+    --kufi: #dde3ef;                /* kornizat */
+    --sfondi-karte: #ffffff;
+    --rrezja: 12px;                 /* cepat e rrumbullakosur */
+    --hije: 0 2px 6px rgba(16, 24, 43, 0.06);
+    --hije-hover: 0 14px 32px rgba(18, 62, 140, 0.18);
+    --lehtë: cubic-bezier(0.22, 0.61, 0.36, 1);   /* lëvizje e butë */
+
+    padding: clamp(24px, 4vw, 44px) 0 clamp(40px, 6vw, 72px);
+}
+
+
+/* ---------- 2. Titulli i faqes ---------- */
+.faqe-titulli {
+    position: relative;
+    margin: 0 0 clamp(20px, 3vw, 32px);
+    padding-bottom: 14px;
+    font-size: clamp(24px, 4vw, 34px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--nata);
+}
+
+/* vija blu poshtë titullit */
+.faqe-titulli::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 64px;
+    height: 4px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, var(--blu), var(--blu-hapur));
+    transition: width 0.5s var(--lehtë);
+}
+
+/* vija zgjatet në hover */
+.faqe-titulli:hover::after {
+    width: 120px;
+}
+
+
+/* ---------- 3. Grid-i kryesor (3 kolona) ---------- */
+.lajmet-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) 2px minmax(280px, 1fr);
+    gap: clamp(20px, 3vw, 32px);
+    align-items: stretch;                /* anët me lartësi të njëjtë */
+}
+
+/* vija vertikale në mes */
+.ndares-vertikal {
+    align-self: stretch;
+    width: 2px;
+    min-height: 0;
+    border-radius: 2px;
+    background: linear-gradient(180deg, var(--blu), rgba(18, 62, 140, 0.15));
+}
+
+
+/* ---------- 4. Lajmi kryesor (majtas) ---------- */
+.lajmi-kryesor {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--sfondi-karte);
+    border: 1px solid var(--kufi);
+    border-radius: var(--rrezja);
+    overflow: hidden;
+    box-shadow: var(--hije);
+    transition: transform 0.35s var(--lehtë), box-shadow 0.35s var(--lehtë);
+}
+

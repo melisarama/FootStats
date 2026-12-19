@@ -1,0 +1,124 @@
+/* Anëtari 3 – Tabela dhe formulari */
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; }
+caption { text-align: left; color: #46536a; padding: 0 0 10px; }
+th,td { padding: 12px; border-bottom: 1px solid #dce1e8; text-align: left; }
+th { background: #17233a; color: white; }
+tbody tr:nth-child(even) { background: #eef1f5; }
+.booking-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 22px; }
+@media(max-width: 750px) { .booking-grid { grid-template-columns: 1fr; } }
+
+.page-banner {
+  background: linear-gradient(135deg, #17233a 0%, #0f3b82 100%);
+  color: #ffffff;
+  padding: 36px 0;
+  border-bottom: 3px solid #1d5fd6;
+}
+
+.page-banner .eyebrow {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ec2ff;
+}
+
+.page-banner h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.page-banner p:last-child {
+  margin: 0;
+  color: #dce6f7;
+  max-width: 650px;
+}
+
+.section {
+  padding: 28px 0 48px;
+}
+
+body {
+  background: #f1f4f8;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #17233a;
+  margin: 0;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d5dce6;
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #17233a;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.field label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #17233a;
+}
+
+.field select,
+.field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid #cfd7e3;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #ffffff;
+  color: #17233a;
+}
+
+#booking button[type="submit"] {
+  background: #0f3b82;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 11px 22px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+#booking button[type="submit"]:hover {
+  background: #0b2d66;
+}
+
+
+
+.site-header .container {
+  width: 92%;
+  max-width: 1120px;
+  padding: 0;
+}
+
+.site-header .header-inner {
+  padding: 18px 0;
+}
+
+.site-header nav ul {
+  gap: 14px;
+}

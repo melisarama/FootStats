@@ -83,3 +83,299 @@
     transition: transform 0.35s var(--lehtë), box-shadow 0.35s var(--lehtë);
 }
 
+
+/* hover: karta ngrihet lehtë */
+.lajmi-kryesor:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--hije-hover);
+}
+
+/* kutia e fotos (zë hapësirën mbi tekst) */
+.lajmi-kryesor-foto {
+    position: relative;
+    flex: 1 1 auto;
+    min-height: 250px;
+    max-height: 360px;
+    overflow: hidden;
+    background: #041326;
+}
+
+/* foto e plotë (contain); "cover" nëse duam ta mbushë krejt */
+.lajmi-kryesor-foto img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    object-fit: contain;
+    transition: transform 0.7s var(--lehtë);
+}
+
+.lajmi-kryesor:hover .lajmi-kryesor-foto img {
+    transform: scale(1.03);
+}
+
+.lajmi-kryesor-permbajtje {
+    flex: none;
+    padding: clamp(16px, 2.5vw, 26px);
+}
+
+/* etiketa "Kryesore" */
+.etiketa {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--blu);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.lajmi-kryesor-permbajtje h2 {
+    margin: 0 0 10px;
+    font-size: clamp(20px, 2.6vw, 26px);
+    line-height: 1.25;
+    color: var(--nata);
+    transition: color 0.25s ease;
+}
+
+.lajmi-kryesor:hover .lajmi-kryesor-permbajtje h2 {
+    color: var(--blu);
+}
+
+.lajmi-kryesor-permbajtje p {
+    margin: 0;
+    line-height: 1.65;
+    color: var(--tekst);
+}
+
+
+/* ---------- 5. Tri lajmet anësore (djathtas) ---------- */
+.lajmet-anësore {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.lajm-kuti {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: min-content;             /* jo më e ulët se foto + teksti */
+    overflow: hidden;
+    background: var(--sfondi-karte);
+    border: 1px solid var(--kufi);
+    border-radius: var(--rrezja);
+    box-shadow: var(--hije);
+    transition: transform 0.35s var(--lehtë), box-shadow 0.35s var(--lehtë),
+                border-color 0.35s ease;
+}
+
+/* vija blu poshtë kartës (shfaqet në hover) */
+.lajm-kuti::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--blu), var(--blu-hapur));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s var(--lehtë);
+}
+
+/* hover dhe navigim me tastierë (Tab) */
+.lajm-kuti:hover,
+.lajm-kuti:focus-within {
+    transform: translateY(-5px);
+    border-color: rgba(18, 62, 140, 0.35);
+    box-shadow: var(--hije-hover);
+}
+
+.lajm-kuti:hover::after,
+.lajm-kuti:focus-within::after {
+    transform: scaleX(1);
+}
+
+/* fotot me përmasa të njëjta (16:9) */
+.lajm-kuti img {
+    display: block;
+    flex: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: 50% 30%;
+    transition: transform 0.6s var(--lehtë);
+}
+
+/* pozicioni i secilës foto (që të mos priten fytyrat) */
+.lajm-kuti:nth-child(1) img { object-position: 50% 22%; }   /* trajneri */
+.lajm-kuti:nth-child(2) img { object-position: 50% 50%; }   /* stërvitja */
+.lajm-kuti:nth-child(3) img { object-position: 50% 35%; }   /* skuadra */
+
+.lajm-kuti:hover img {
+    transform: scale(1.06);
+}
+
+/* teksti qëndron mbi foton kur ajo zmadhohet */
+.lajm-kuti-teksti {
+    position: relative;
+    z-index: 1;
+    flex: 1 0 auto;                      /* teksti nuk shkurtohet */
+    padding: 14px 16px 16px;
+    background: var(--sfondi-karte);
+}
+
+.lajm-kuti-teksti h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    line-height: 1.3;
+    color: var(--nata);
+    transition: color 0.25s ease;
+}
+
+.lajm-kuti:hover .lajm-kuti-teksti h3 {
+    color: var(--blu);
+}
+
+.lajm-kuti-teksti p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--tekst-zbehtë);
+}
+
+
+/* ---------- 6. Pamja në ekrane të vegjël (tablet/telefon) ---------- */
+@media (max-width: 820px) {
+    .lajmet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ndares-vertikal {
+        width: 100%;
+        height: 2px;
+        min-height: 0;
+    }
+}
+
+
+/* ---------- 7. Shiriti i lajmeve poshtë (3 karta + shigjeta) ---------- */
+.lajmet-shirit {
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 2px solid #dde3ef;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.shirit-kutite {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.shirit-kuti {
+    background: #ffffff;
+    border: 1px solid #dde3ef;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 12px;
+}
+
+.shirit-kuti img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.shirit-kuti h3 {
+    margin: 10px 12px 4px;
+    font-size: 15px;
+    color: #10182b;
+}
+
+.shirit-kuti p {
+    margin: 0 12px;
+    font-size: 13px;
+    color: #475569;
+}
+
+/* shigjetat < dhe > */
+.shirit-shigjete {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid #123e8c;
+    background: #ffffff;
+    color: #123e8c;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+}
+
+.shirit-shigjete:hover {
+    background: #123e8c;
+    color: #ffffff;
+}
+
+/* telefon: kartat e shiritit njëra mbi tjetrën */
+@media (max-width: 768px) {
+    .shirit-kutite {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ---------- 8. Hapësira e reklamës ---------- */
+.reklama-container {
+    margin: 36px 0;
+    text-align: center;
+    width: 100%;
+}
+
+.reklama-etiketa {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #8892b0;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.reklama-banner {
+    display: block;
+    max-width: 100%;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+.reklama-banner:hover {
+    transform: scale(1.005);
+}
+
+.reklama-banner img {
+    width: 100%;
+    height: auto;
+    max-height: 160px;                   /* lartësia standarde e banerit */
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}

@@ -1,0 +1,133 @@
+/* Pjesa hyrese e historikut */
+
+.hyrje-historiku {
+    background: linear-gradient(135deg, #10182b, #123e8c);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hyrje-historiku h1 {
+    font-size: 48px;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+}
+
+.hyrje-historiku p {
+    font-size: 18px;
+    color: #dbe4f5;
+}
+
+/* Themelimi i klubit */
+
+.themelimi {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.teksti-historikut h2 {
+    color: #123e8c;
+    font-size: 30px;
+}
+
+.teksti-historikut p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.themelimi img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Rrugetimi nder vite */
+
+.seksioni-historikut {
+    background: #eaf0f8;
+}
+
+.seksioni-historikut h2 {
+    text-align: center;
+    color: #123e8c;
+    font-size: 32px;
+    margin: 0 0 35px;
+}
+
+.kronologjia {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.ngjarja {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 4px solid #123e8c;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.ngjarja:hover {
+    transform: translateY(-5px);
+}
+
+.ngjarja span {
+    font-size: 32px;
+    font-weight: bold;
+    color: #123e8c;
+}
+
+.ngjarja h3 {
+    color: #17233a;
+    margin: 10px 0;
+}
+
+.ngjarja p {
+    color: #69748a;
+    margin-bottom: 0;
+}
+
+/* Pjesa e tifozeve */
+
+.tifozet {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.tifozet img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tifozet h2 {
+    font-size: 30px;
+    color: #123e8c;
+}
+
+.tifozet p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Pershtatja per telefona */
+
+@media (max-width: 768px) {
+    .themelimi,
+    .kronologjia,
+    .tifozet {
+        grid-template-columns: 1fr;
+    }
+
+    .hyrje-historiku h1 {
+        font-size: 34px;
+    }
+}

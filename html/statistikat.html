@@ -49,57 +49,256 @@
         </div>
     </section>
 
-   
-    <section class="stats-content section">
-        <div class="container">
-            <div class="competition-filter">
-            </div>
 
-            <div class="position-grid">
-                <article class="position-card"></article>
-                <article class="position-card"></article>
-                <article class="position-card"></article>
-                <article class="position-card"></article>
-            </div>
+<!-- statisktikat generale -->
 
-            <div class="dashboard-grid">
+    <div class="stat-cards">
+    <article>
+        <span>Ndeshje</span>
+        <strong id="matches-stat">28</strong>
+        <small>Superliga</small>
+    </article>
 
-                <article class="panel">                 
-                </article>
+    <article>
+        <span>Fitore</span>
+        <strong id="wins-stat">18</strong>
+        <small id="wins-note">64% e ndeshjeve</small>
+    </article>
 
-                <article class="panel">                   
-                </article>
-            </div>
+    <article>
+        <span>Gola të shënuar</span>
+        <strong id="goals-stat">51</strong>
+        <small id="goals-note">1.82 për ndeshje</small>
+    </article>
 
-           
-            <div class="dashboard-grid lower-grid">
+    <article>
+        <span>Pikë</span>
+        <strong id="points-stat">58</strong>
+        <small id="rank-note">Vend 1 në ligë</small>
+    </article>
+</div>
 
-                <article class="panel">                 
-                </article>
 
-                <article class="panel">                   
-                </article>
 
-            </div>
+<!-- tabela -->
 
-          
-            <div class="dashboard-grid">
+<article class="panel table-panel">
 
-                <article class="panel">       
-                </article>
-
-                <article class="panel">              
-                </article>
-
-            </div>
-
-            <article class="panel match-metrics">    
-            </article>
-
+    <div class="panel-heading">
+        <div>
+            <p class="eyebrow dark">Superliga</p>
+            <h2>Renditja aktuale</h2>
         </div>
-    </section>
+    </div>
+   
 
-</main>
+    <div class="table-scroll">
+        <table>
+
+            <strong style="color: red;">Pesë ekipet kryesuese</STRON>
+
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Ekipi</th>
+                    <th>N</th>
+                    <th>G</th>
+                    <th>P</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr class="drita-row">
+                    <td>1</td>
+                    <td>Drita</td>
+                    <td>28</td>
+                    <td>18</td>
+                    <td>58</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Ballkani</td>
+                    <td>28</td>
+                    <td>17</td>
+                    <td>55</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Llapi</td>
+                    <td>28</td>
+                    <td>15</td>
+                    <td>49</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Prishtina</td>
+                    <td>28</td>
+                    <td>14</td>
+                    <td>46</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Malisheva</td>
+                    <td>28</td>
+                    <td>12</td>
+                    <td>41</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </div>
+
+</article>
+
+        
+<!-- golashenusit me te mire  -->
+
+    
+
+<article class="panel scorers-panel">
+
+    <div class="panel-heading">
+        <div>
+            <p class="eyebrow dark">Skuadra</p>
+            <h2>Golashënuesit</h2>
+        </div>
+    </div>
+
+    <div class="top-scorers">
+
+        <div class="top-scorer">
+            <div class="scorer-info">
+                <strong>Blerim Krasniqi</strong>
+                <span>13 gola</span>
+            </div>
+            <div class="scorer-track">
+                <i style="width: 100%"></i>
+            </div>
+        </div>
+
+        <div class="top-scorer">
+            <div class="scorer-info">
+                <strong>Besnik Krasniqi</strong>
+                <span>10 gola</span>
+            </div>
+            <div class="scorer-track">
+                <i style="width: 75%"></i>
+            </div>
+        </div>
+
+        <div class="top-scorer">
+            <div class="scorer-info">
+                <strong>Arb Manaj</strong>
+                <span>7 gola</span>
+            </div>
+            <div class="scorer-track">
+                <i style="width: 58.3%"></i>
+            </div>
+        </div>
+
+       
+    
+
+        <div class="top-scorer">
+            <div class="scorer-info">
+                <strong>Kemehlo Nguena</strong>
+                <span>2 gola</span>
+            </div>
+            <div class="scorer-track">
+                <i style="width: 25%"></i>
+            </div>
+        </div>
+
+    </div>
+
+</article>
+
+
+
+
+
+<!-- sattistikat e sezonit -->
+
+<section class="possession-section">
+
+    <div class="possession-heading">
+        <div>
+            <p class="eyebrow dark">Statistikat e sezonit</p>
+            <h2>Posedimi i topit</h2>
+            <p>Mesatarja e posedimit në ndeshjet e sezonit</p>
+        </div>
+
+        <div class="possession-average">
+            <strong>58%</strong>
+            <span>Mesatarja</span>
+        </div>
+    </div>
+
+    <div class="possession-list">
+
+        <div class="possession-item">
+            <div class="possession-info">
+                <strong>Drita - Ballkani</strong>
+                <span>62%</span>
+            </div>
+            <div class="possession-bar">
+                <div style="width: 62%"></div>
+            </div>
+        </div>
+
+        <div class="possession-item">
+            <div class="possession-info">
+                <strong>Drita - Prishtina</strong>
+                <span>55%</span>
+            </div>
+            <div class="possession-bar">
+                <div style="width: 55%"></div>
+            </div>
+        </div>
+
+        <div class="possession-item">
+            <div class="possession-info">
+                <strong>Drita - Llapi</strong>
+                <span>68%</span>
+            </div>
+            <div class="possession-bar">
+                <div style="width: 68%"></div>
+            </div>
+        </div>
+
+        <div class="possession-item">
+            <div class="possession-info">
+                <strong>Drita - Gjilani</strong>
+                <span>49%</span>
+            </div>
+            <div class="possession-bar">
+                <div style="width: 49%"></div>
+            </div>
+        </div>
+
+        <div class="possession-item">
+            <div class="possession-info">
+                <strong>Drita - Malisheva</strong>
+                <span>56%</span>
+            </div>
+            <div class="possession-bar">
+                <div style="width: 56%"></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+</body>
+</html>
+    
+
 
 
     

@@ -265,3 +265,193 @@
         min-height: 0;
     }
 }
+
+
+/* ---------- 7. Shiriti i lajmeve poshtë (3 karta + shigjeta) ---------- */
+.lajmet-shirit {
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 2px solid #dde3ef;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.shirit-kutite {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.shirit-kuti {
+    background: #ffffff;
+    border: 1px solid #dde3ef;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 12px;
+}
+
+.shirit-kuti img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.shirit-kuti h3 {
+    margin: 10px 12px 4px;
+    font-size: 15px;
+    color: #10182b;
+}
+
+.shirit-kuti p {
+    margin: 0 12px;
+    font-size: 13px;
+    color: #475569;
+}
+
+/* shigjetat < dhe > */
+.shirit-shigjete {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid #123e8c;
+    background: #ffffff;
+    color: #123e8c;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+}
+
+.shirit-shigjete:hover {
+    background: #123e8c;
+    color: #ffffff;
+}
+
+/* telefon: kartat e shiritit njëra mbi tjetrën */
+@media (max-width: 768px) {
+    .shirit-kutite {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ---------- 8. Hapësira e reklamës ---------- */
+.reklama-container {
+    margin: 36px 0;
+    text-align: center;
+    width: 100%;
+}
+
+.reklama-etiketa {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #8892b0;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.reklama-banner {
+    display: block;
+    max-width: 100%;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+.reklama-banner:hover {
+    transform: scale(1.005);
+}
+
+.reklama-banner img {
+    width: 100%;
+    height: auto;
+    max-height: 160px;                   /* lartësia standarde e banerit */
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+
+}
+
+/* telefon: baneri më i ulët */
+@media (max-width: 768px) {
+    .reklama-container {
+        margin: 24px 0;
+    }
+    .reklama-banner img {
+        max-height: 120px;
+    }
+}
+
+/* karta e shiritit: lëviz dhe ka hije në hover, si kartat lart */
+.shirit-kuti {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #dde3ef;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 12px;
+    box-shadow: 0 2px 6px rgba(16, 24, 43, 0.06);
+    transition: transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1),
+                box-shadow 0.35s cubic-bezier(0.22, 0.61, 0.36, 1),
+                border-color 0.35s ease;
+}
+
+.shirit-kuti img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.shirit-kuti h3 {
+    margin: 10px 12px 4px;
+    font-size: 15px;
+    color: #10182b;
+    transition: color 0.25s ease;
+}
+
+/* vija blu poshtë kartës (shfaqet në hover) */
+.shirit-kuti::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #123e8c, #1d5fd1);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* hover dhe navigim me tastierë (Tab) */
+.shirit-kuti:hover,
+.shirit-kuti:focus-within {
+    transform: translateY(-5px);
+    border-color: rgba(18, 62, 140, 0.35);
+    box-shadow: 0 14px 32px rgba(18, 62, 140, 0.18);
+}
+
+.shirit-kuti:hover::after,
+.shirit-kuti:focus-within::after {
+    transform: scaleX(1);
+}
+
+/* foto zmadhohet lehtë, titulli bëhet blu */
+.shirit-kuti:hover img {
+    transform: scale(1.06);
+}
+
+.shirit-kuti:hover h3 {
+    color: #123e8c;
+}
+

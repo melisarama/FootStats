@@ -197,4 +197,191 @@
 }
 
 
+/* STATISTIKAT E SEZONIT */
+
+.stat-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.stat-cards article {
+    background: #fff;
+    border: 1px solid #dde4ef;
+    border-top: 4px solid #123e8c;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(30,47,78,.07);
+}
+
+
+.stat-cards article:first-child {
+    border-top-color: #e30613;
+}
+
+
+.stat-cards span {
+    display: block;
+    color: #69748a;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+
+.stat-cards strong {
+    display: block;
+    color: #123e8c;
+    font-size: 38px;
+    line-height: 1.1;
+    margin: 8px 0 4px;
+}
+
+
+.stat-cards small {
+    color: #8591a3;
+}
+
+
+
+.table-panel table {
+    font-size: 14px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-panel th,
+.table-panel td {
+    padding: 11px 8px;
+    text-align: left;
+}
+
+.table-panel th {
+    background: #edf2fa;
+    color: #24324a;
+}
+
+
+.table-panel tr.drita-row {
+    background: #e8f0ff !important;
+}
+
+.table-panel tr.drita-row td {
+    color: #bdbdbd;
+    font-weight: bold;
+}
+
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+
+
+.table-panel {
+    background: linear-gradient(120deg,
+        #618de3 0%,
+        #e9ecef 100%);
+    border: 1px solid #dde4ef;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+
+.table-panel .panel-heading {
+    background: linear-gradient(linear-gradient(120deg,
+        #fcfcfd8d 0%,
+        #005cfabc 100%));
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.table-panel .panel-heading h2 {
+    font-size: 24px;
+    color: #09152d;
+}
+
+.table-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+.table-panel table {
+  background: linear-gradient(120deg,
+        #f6f6f6 0%,
+        #0049ae 100%);
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+
+
+
+.table-panel caption {
+    text-align: left;
+    color: #7b879a;
+    padding-bottom: 12px;
+    font-size: 13px;
+}
+
+
+
+.table-panel th {
+    background: #edf2fa;
+    color: #24324a;
+    font-weight: bold;
+    text-align: left;
+    padding: 12px 8px;
+}
+
+
+
+.table-panel td {
+    padding: 11px 8px;
+    border-bottom: 1px solid #e5e9f0;
+    color: #526078;
+}
+
+
+
+.table-panel tr.drita-row {
+    background: #e8f0ff !important;
+}
+
+.table-panel tr.drita-row td {
+    color: #123e8c;
+    font-weight: bold;
+}
+
+
+
+.table-panel tbody tr:hover {
+    background: #f5f7fb;
+}
+
+
+
+@media (max-width: 580px) {
+    .table-panel {
+        padding: 18px;
+    }
+
+    .table-panel table {
+        font-size: 12px;
+    }
+
+    .table-panel th,
+    .table-panel td {
+        padding: 9px 6px;
+    }
+}
+
+
+
 

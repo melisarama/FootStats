@@ -383,5 +383,101 @@
 }
 
 
+/* GOLASHENUESIT */
+
+.scorers-panel {
+    background:
+        radial-gradient(circle at top right, rgba(227, 6, 19, 0.14), transparent 42%),
+        linear-gradient(135deg, #0b1936 0%, #123e8c 55%, #1d5ec4 100%);
+    border: 1px solid rgba(143, 181, 255, 0.25);
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 14px 34px rgba(9, 21, 45, 0.18);
+    color: #ffffff;
+}
+
+.top-scorer {
+    margin-bottom: 18px;
+    padding: 12px 14px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    backdrop-filter: blur(6px);
+    transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease;
+}
+
+.top-scorer:last-child {
+    margin-bottom: 0;
+}
+
+.top-scorer:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.13);
+    border-color: rgba(255, 255, 255, 0.24);
+}
+
+.scorer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+}
+
+.scorer-info strong {
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    color: #ffffff;
+}
+
+.scorer-info span {
+    color: #ffffff;
+    background: rgba(227, 6, 19, 0.9);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 12.5px;
+    box-shadow: 0 4px 12px rgba(227, 6, 19, 0.35);
+}
+
+.scorer-track {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    overflow: hidden;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.scorer-track i {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #ff3b47 0%, #e30613 60%, #ffb3b8 100%);
+    border-radius: 999px;
+    box-shadow: 0 0 14px rgba(227, 6, 19, 0.55);
+    transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 580px) {
+    .scorers-panel {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .top-scorer {
+        padding: 10px 12px;
+    }
+
+    .scorer-info strong {
+        font-size: 13px;
+    }
+
+    .scorer-info span {
+        font-size: 12px;
+        padding: 2px 8px;
+    }
+}
+
+
+
 
 

@@ -1,24 +1,63 @@
 <!DOCTYPE html>
 <html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lojtarët e Drita FC dhe filtrimi sipas pozitës.">
-    <title>Ekipi | Drita FC</title>
-    <link rel="stylesheet" href="../css/main.css">
-    <link rel="stylesheet" href="../css/ekipi.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekipi | Drita FC</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/ekipi.css">
+  <script src="../js/ekipi.js" defer></script>
 </head>
-<header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="index.html"><img src="../img/drita.pabackground.png" alt="Drita FC"> <span>FC</span></a>
-        <nav aria-label="Navigimi kryesor"><ul>
-          <li><a href="index.html">Ballina</a></li>
-          <li><a href="ekipi.html" aria-current="page">Ekipi</a></li>
-          <li><a href="ndeshjet.html">Ndeshjet & biletat</a></li>
-          <li><a href="statistikat.html">Statistikat</a></li>
-          <li><a href="lajmet.html">Lajmet</a></li>
-          <li><a href="historiku.html">Historiku</a></li>
-          <li><a href="kontakti.html">Kontakti</a></li>
-        </ul></nav>
-      </div>
-    </header>
+<body class="drita-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="../img/drita.pabackground.png" alt="Drita FC"> <span>FC</span></a>
+      <nav aria-label="Navigimi kryesor"><ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="ekipi.html" aria-current="page">Ekipi</a></li>
+        <li><a href="ndeshjet.html">Ndeshjet &amp; biletat</a></li>
+        <li><a href="statistikat.html">Statistikat</a></li>
+        <li><a href="lajmet.html">Lajmet</a></li>
+        <li><a href="historiku.html">Historiku</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main class="drita-squad">
+    <section class="drita-header">
+      <p class="drita-season">FC DRITA · 2026/27</p>
+      <h1>Skuadra</h1>
+      <p>Kliko mbi një lojtar për të lexuar profilin dhe historinë e tij.</p>
+    </section>
+    <div class="drita-filters" role="group" aria-label="Filtro lojtarët sipas pozitës">
+      <button type="button" data-filter="Të gjithë" aria-pressed="true">Të gjithë</button>
+      <button type="button" data-filter="Portier" aria-pressed="false">Portierët</button>
+      <button type="button" data-filter="Mbrojtës" aria-pressed="false">Mbrojtësit</button>
+      <button type="button" data-filter="Mesfushor" aria-pressed="false">Mesfushorët</button>
+      <button type="button" data-filter="Sulmues" aria-pressed="false">Sulmuesit</button>
+    </div>
+    <div id="drita-players" class="drita-grid">Nëse lista nuk hapet, kontrollo skedarin js/ekipi.js.</div>
+    <div class="drita-footer">
+      Të dhënat e sezonit 2026/27, kontrolluar më 17.12.2026.
+      <a href="https://www.uefa.com/nationalassociations/teams/2608290/squad/" target="_blank" rel="noopener noreferrer">Burimi i skuadrës: UEFA</a>.
+      Përditësimet zyrtare të klubit mund të ndryshojnë listën.
+    </div>
+  </main>
+  <dialog id="drita-profile" class="drita-profile" aria-labelledby="drita-name">
+    <form method="dialog"><button class="drita-close" aria-label="Mbyll profilin">×</button></form>
+    <div id="drita-profile-photo" class="drita-photo drita-profile-photo"></div>
+    <div class="drita-profile-content">
+      <p id="drita-position" class="drita-season"></p>
+      <h2 id="drita-name"></h2>
+      <dl class="drita-facts">
+        <div><dt>Numri</dt><dd id="drita-number"></dd></div>
+        <div><dt>Mosha</dt><dd id="drita-age"></dd></div>
+        <div><dt>Shtetësia sportive</dt><dd id="drita-country"></dd></div>
+      </dl>
+      <h3>Historia e karrierës</h3>
+      <p id="drita-bio"></p>
+      <a id="drita-source" target="_blank" rel="noopener noreferrer">Burimi i informacionit ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

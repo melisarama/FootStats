@@ -1,124 +1,124 @@
 /* Anëtari 3 – Tabela dhe formulari */
-.table-scroll { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; background: white; }
-caption { text-align: left; color: #46536a; padding: 0 0 10px; }
-th,td { padding: 12px; border-bottom: 1px solid #dce1e8; text-align: left; }
-th { background: #17233a; color: white; }
-tbody tr:nth-child(even) { background: #eef1f5; }
-.booking-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 22px; }
-@media(max-width: 750px) { .booking-grid { grid-template-columns: 1fr; } }
-
-.page-banner {
-  background: linear-gradient(135deg, #17233a 0%, #0f3b82 100%);
-  color: #ffffff;
-  padding: 36px 0;
-  border-bottom: 3px solid #1d5fd6;
+.table-scroll {
+  overflow-x: auto;
 }
 
-.page-banner .eyebrow {
-  margin: 0 0 6px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #9ec2ff;
-}
-
-.page-banner h1 {
-  margin: 0 0 8px;
-  font-size: 2rem;
-  line-height: 1.2;
-}
-
-.page-banner p:last-child {
-  margin: 0;
-  color: #dce6f7;
-  max-width: 650px;
-}
-
-.section {
-  padding: 28px 0 48px;
-}
-
-body {
-  background: #f1f4f8;
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #17233a;
-  margin: 0;
-}
-
-.container {
-  max-width: 1050px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.card {
-  background: #ffffff;
-  border: 1px solid #d5dce6;
-  border-radius: 10px;
-  padding: 28px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-}
-
-.card h2 {
-  margin-top: 0;
-  color: #17233a;
-}
-
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-bottom: 18px;
-}
-
-.field label {
-  font-weight: 700;
-  font-size: 0.95rem;
-  color: #17233a;
-}
-
-.field select,
-.field input {
+table {
   width: 100%;
-  box-sizing: border-box;
-  padding: 11px 14px;
-  border: 1px solid #cfd7e3;
-  border-radius: 8px;
-  font-size: 1rem;
-  background: #ffffff;
+  border-collapse: collapse;
+  background: white;
+}
+
+caption {
+  text-align: left;
+  color: #46536a;
+  padding: 0 0 10px;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #dce1e8;
+  text-align: left;
+}
+
+th {
+  background: #17233a;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: #eef1f5;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 22px;
+}
+
+@media(max-width: 750px) {
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Karta e konfirmimit (stil bilete) */
+.ticket-card {
+  position: relative;
+  margin-top: 24px;
+  border-left: 5px solid #1b7a43;
+  border-top: 2px dashed #c8d2e0;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f8fc 100%);
+  animation: shfaqKarten 0.4s ease;
+}
+
+.ticket-card[hidden] {
+  display: none;
+}
+
+.ticket-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ticket-badge {
+  font-size: 0.85rem;
+  font-weight: 600;
   color: #17233a;
+  background: #e3eaf5;
+  padding: 4px 10px;
+  border-radius: 999px;
 }
 
-#booking button[type="submit"] {
-  background: #0f3b82;
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 0.95rem;
-  padding: 11px 22px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-top: 4px;
+.ticket-number span {
+  display: block;
+  color: #46536a;
 }
 
-#booking button[type="submit"]:hover {
-  background: #0b2d66;
+.ticket-number strong {
+  font-size: 3rem;
+  line-height: 1.1;
+  color: #123f8c;
 }
 
-
-
-.site-header .container {
-  width: 92%;
-  max-width: 1120px;
-  padding: 0;
+.ticket-card dl {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 10px;
+  padding: 14px 0;
+  border-top: 1px dashed #cbd5e1;
+  border-bottom: 1px dashed #cbd5e1;
 }
 
-.site-header .header-inner {
-  padding: 18px 0;
+.ticket-card dt {
+  color: #46536a;
 }
 
-.site-header nav ul {
-  gap: 14px;
+.ticket-card dd {
+  margin: 0;
+  font-weight: bold;
+}
+
+.ticket-note {
+  margin-top: 12px;
+  color: #46536a;
+  font-size: 0.92rem;
+}
+
+@keyframes shfaqKarten {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

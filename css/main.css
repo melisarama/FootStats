@@ -14,3 +14,17 @@ nav a { display: block; padding: 9px 12px; text-decoration: none; border-radius:
 nav a:hover, nav a[aria-current="page"] { background: #123e8c; }
 
 .section { padding: 48px 0; }
+
+.site-footer { background:#08152f; color:#fff; padding:70px 0 20px; }
+.fundi-siper { display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:65px; padding-bottom:55px; }
+.brendi-fundit { display:inline-block; margin-bottom:15px; }
+.brendi-fundit img { width:145px; height:auto; display:block; }
+.fundi-siper p { color:#c4cee0; font-size:16px; line-height:1.7; margin:0; }
+.fundi-siper h3 { color:#fff; font-size:17px; text-transform:uppercase; letter-spacing:1px; margin:0 0 25px; }
+.fundi-siper > div > a:not(.brendi-fundit):not(.butoni-fundit) { display:block; color:#c4cee0; text-decoration:none; font-size:18px; margin-bottom:15px; transition:.3s; }
+.fundi-siper > div > a:not(.brendi-fundit):not(.butoni-fundit):hover { color:#fff; padding-left:5px; }
+.butoni-fundit { display:inline-block; margin-top:12px; padding:16px 20px; border:1px solid #8da9d7; color:#a9c4f2; text-decoration:none; font-size:16px; transition:.3s; }
+.butoni-fundit:hover { background:#123e8c; color:#fff; border-color:#123e8c; }
+
+.fundi-brenda { border-top:1px solid #263550; padding-top:20px; display:flex; justify-content:space-between; align-items:center; gap:15px; }
+.fundi-brenda p { color:#d0d7e4; font-size:15px; margin:0; }

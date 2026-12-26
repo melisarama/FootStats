@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Formular demonstrues kontakti dhe informacione për klubin.">
+  <meta name="description" content="Zgjidh ndeshjen e Drita FC dhe rezervo biletat.">
   <title>Ndeshjet & Biletat | Drita FC</title>
   <link rel="stylesheet" href="../css/main.css">
   <link rel="stylesheet" href="../css/ndeshjet.css">
@@ -60,8 +60,8 @@
             <label for="quantity">Sasia</label>
             <input id="quantity" type="number" value="1" min="1" max="6">
           </div>
-          <p>Totali: <strong id="total">10.00 €</strong></p>
-          <button type="submit">Rezervo</button>
+          <p class="booking-total">Totali: <strong id="total">10.00 €</strong></p>
+          <button class="booking-button" type="submit">Rezervo</button>
           <p class="feedback" role="status" id="booking-feedback"></p>
         </form>
       </article>
@@ -91,7 +91,6 @@
 
         <p class="ticket-note">Ky është simulim. Nuk u krye pagesë.</p>
       </section>
-    </main>
     </section>
   </main>
 

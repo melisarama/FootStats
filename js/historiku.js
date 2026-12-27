@@ -66,3 +66,16 @@ const vitet = vitiAktual - 1947;
 
 document.getElementById("vitet-klubit").textContent =
     vitet + " vite histori, traditë dhe krenari!";
+    // Shfaqja dhe fshehja e butonit
+$(window).on("scroll", function() {
+    if ($(this).scrollTop() > 300) {
+        $("#kthehu-lart").show();
+    } else {
+        $("#kthehu-lart").hide();
+    }
+});
+
+// Kthimi ne fillim te faqes
+$("#kthehu-lart").on("click", function() {
+    $("html, body").animate({ scrollTop: 0 }, 500);
+});

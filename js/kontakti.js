@@ -35,7 +35,14 @@ formulari.addEventListener("submit", function(event) {
         return;
     }
 
-   njoftimi.textContent = "";
-alert("Formulari është plotësuar me sukses!");
+   njoftimi.textContent = "Formulari është plotësuar me sukses!";
+njoftimi.style.color = "green";
 formulari.reset();
+
+// Largimi automatik i njoftimit
+setTimeout(function() {
+    if (njoftimi.style.color === "green") {
+        njoftimi.textContent = "";
+    }
+}, 4000);
 });

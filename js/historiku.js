@@ -48,3 +48,15 @@ function shfaqNgjarjet(lista) {
 }
 
 shfaqNgjarjet(ngjarjet);
+// Filtrimi i ngjarjeve sipas periudhes
+const filtri = document.getElementById("filtri");
+
+filtri.addEventListener("change", function() {
+    if (filtri.value === "para") {
+        shfaqNgjarjet(ngjarjet.filter(n => n.viti < 2000));
+    } else if (filtri.value === "pas") {
+        shfaqNgjarjet(ngjarjet.filter(n => n.viti >= 2000));
+    } else {
+        shfaqNgjarjet(ngjarjet);
+    }
+});

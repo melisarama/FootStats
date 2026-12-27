@@ -4,7 +4,12 @@ const emri = document.getElementById("emri");
 const email = document.getElementById("email");
 const mesazhi = document.getElementById("mesazhi");
 const njoftimi = document.getElementById("njoftimi");
+const numeruesi = document.getElementById("numeruesi");
 
+// Numerimi i karaktereve
+mesazhi.addEventListener("input", function() {
+    numeruesi.textContent = mesazhi.value.length + " / 500 karaktere";
+});
 // Shfaqja e gabimeve ne faqe
 function shfaqGabimin(teksti) {
     njoftimi.textContent = teksti;
@@ -38,6 +43,7 @@ formulari.addEventListener("submit", function(event) {
    njoftimi.textContent = "Formulari është plotësuar me sukses!";
 njoftimi.style.color = "green";
 formulari.reset();
+numeruesi.textContent = "0 / 500 karaktere";
 
 // Largimi automatik i njoftimit
 setTimeout(function() {

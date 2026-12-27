@@ -2,9 +2,6 @@ import { useState } from 'react'
 import './statistics.css'
 
 
-
-import { useState } from 'react'
-
 const seasons = {
   '2026/27': { Ndeshje: 28, Fitore: 18, Gola: 51, Pikë: 58 },
   '2025/26': { Ndeshje: 36, Fitore: 23, Gola: 64, Pikë: 75 },

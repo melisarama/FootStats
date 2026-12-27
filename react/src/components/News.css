@@ -1,0 +1,26 @@
+#lajmet h2 { text-align: center; }
+
+#lajmet .card {
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(16, 24, 43, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#lajmet .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(16, 24, 43, 0.18);
+}
+
+#lajmet .card img {
+  display: block;
+  object-position: center;
+}
+
+#lajmet h3 {
+  margin: 0;
+  padding: 16px;
+  color: #123e8c;
+  font-size: 1.05rem;
+  border-top: 4px solid #123e8c;
+}

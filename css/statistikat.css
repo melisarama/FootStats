@@ -32,7 +32,6 @@
 
 
 .dashboard-grid {
-    display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 22px;
     margin-bottom: 22px;

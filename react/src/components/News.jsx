@@ -1,3 +1,5 @@
+import './News.css'
+
 const news = [
   { title: 'Deklaratat para ndeshjes me Ballkanin', img: 'lajmi-1.jpg' },
   { title: 'Drita nis përgatitjet', img: 'lajmi-2.jpg' },

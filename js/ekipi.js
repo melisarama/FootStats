@@ -37,8 +37,8 @@ const lojtaret = [
   { numri: 93, emri: "Kemehlo Nguena", foto: "kemehlo-nguena.png", pozita: "Mesfushor", mosha: 26, shteti: "Francë", historia: "Nguena u transferua nga Auda e Letonisë në shkurt 2026. Ai ka luajtur për Dritën edhe në kualifikimet e Conference League.", burimi: burimet.transfers },
 
   { numri: 7, emri: "Igball Jashari", foto: "igball-jashari.png", pozita: "Sulmues", mosha: 21, shteti: "Kosovë", historia: "Jashari u transferua nga Drenica në korrik 2026. Ai shënoi një gol në dy paraqitjet e Dritës në kualifikimet e Champions League 2026/27.", burimi: burimet.europa },
-  { numri: 9, emri: "Arb Manaj", foto: "arb-manaj.jpg", pozita: "Sulmues", mosha: 28, shteti: "Kosovë", historia: "Manaj u transferua nga Ballkani në janar 2024. Ai luan si qendërsulmues dhe ka përvojë në garat evropiane me Dritën.", burimi: burimet.transfers },
-  { numri: 17, emri: "Oniks Grezda", foto: "oniks-grezda.png", pozita: "Sulmues", mosha: 19, shteti: "Kosovë", historia: "Grezda iu bashkua Dritës në janar 2026 dhe është ndër lojtarët e rinj të repartit ofensiv.", burimi: burimet.besoccer },
+  { numri: 9, emri: "Arb Manaj", foto: "arb-manaj.png", pozita: "Sulmues", mosha: 28, shteti: "Kosovë", historia: "Manaj u transferua nga Ballkani në janar 2024. Ai luan si qendërsulmues dhe ka përvojë në garat evropiane me Dritën.", burimi: burimet.transfers },
+  { numri: 17, emri: "Oniks Grezda", foto: "oniks-grezda.jpg", pozita: "Sulmues", mosha: 19, shteti: "Kosovë", historia: "Grezda iu bashkua Dritës në janar 2026 dhe është ndër lojtarët e rinj të repartit ofensiv.", burimi: burimet.besoccer },
   { numri: 19, emri: "Blerim Krasniqi", foto: "blerim-krasniqi.png", pozita: "Sulmues", mosha: 30, shteti: "Shqipëri", historia: "Krasniqi është pjesë e Dritës që nga viti 2023. Ai ka luajtur edhe për përfaqësueset e moshave të Shqipërisë.", burimi: burimet.scout },
   { numri: 24, emri: "William Baeten", foto: "william-baeten.png", pozita: "Sulmues", mosha: 29, shteti: "Belgjikë", historia: "Baeten u bashkua me Dritën në korrik 2026. Ai mund të aktivizohet në repartin ofensiv dhe si mesfushor sulmues.", burimi: burimet.besoccer },
   { numri: 77, emri: "Kristal Abazaj", foto: "kristal-abazaj.png", pozita: "Sulmues", mosha: 30, shteti: "Shqipëri", historia: "Abazaj ka luajtur për klube si Luftëtari, Anderlecht, Kukësi dhe Tirana. Në gusht 2025 firmosi me Dritën pas përvojës në Turqi.", burimi: "https://www.koha.net/futboll/abazaj-i-bashkohet-kampiones-se-kosoves" },
@@ -48,6 +48,21 @@ const lojtaret = [
 
 const lista = document.getElementById("drita-players");
 const dialogu = document.getElementById("drita-profile");
+
+// Mbyllja funksionon edhe nëse shfletuesi bllokon formularët.
+const mbyll = dialogu.querySelector(".drita-close");
+mbyll.type = "button";
+mbyll.addEventListener("click", () => dialogu.close());
+
+// Klikimi jashtë profilit e mbyll dritaren.
+dialogu.addEventListener("click", (event) => {
+  if (event.target !== dialogu) return;
+  const kufij = dialogu.getBoundingClientRect();
+  if (event.clientX < kufij.left || event.clientX > kufij.right ||
+      event.clientY < kufij.top || event.clientY > kufij.bottom) {
+    dialogu.close();
+  }
+});
 
 // Nëse fotoja nuk ekziston, shfaqen inicialet e lojtarit.
 function krijoFoton(lojtar) {
@@ -62,9 +77,12 @@ function krijoFoton(lojtar) {
     const foto = document.createElement("img");
     foto.alt = "";
     foto.addEventListener("load", () => inicialet.remove());
-    foto.addEventListener("error", () => foto.remove());
-    foto.src = "../img/lojtaret/" + lojtar.foto;
-    kutia.appendChild(foto);
+    foto.addEventListener("error", () => korniza.remove());
+    foto.src = "../img/portrete/" + lojtar.foto;
+    const korniza = document.createElement("span");
+    korniza.className = "drita-portret";
+    korniza.appendChild(foto);
+    kutia.appendChild(korniza);
   }
   return kutia;
 }

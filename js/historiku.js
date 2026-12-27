@@ -1,0 +1,50 @@
+// Ngjarjet historike te klubit
+const ngjarjet = [
+    {
+        viti: 1947,
+        titulli: "Themelimi",
+        pershkrimi: "Fillimi i historisë së klubit Drita në Gjilan."
+    },
+    {
+        viti: 2001,
+        titulli: "Kupa e Kosovës",
+        pershkrimi: "Drita fiton Kupën e Kosovës."
+    },
+    {
+        viti: 2003,
+        titulli: "Titulli i kampionit",
+        pershkrimi: "Drita shpallet kampione e Kosovës."
+    },
+    {
+        viti: 2018,
+        titulli: "Suksesi evropian",
+        pershkrimi: "Klubi fiton titullin e dytë dhe merr pjesë në kualifikimet e Ligës së Kampionëve."
+    },
+    {
+        viti: 2020,
+        titulli: "Titulli i tretë",
+        pershkrimi: "Drita shpallet përsëri kampione e Kosovës."
+    },
+    {
+        viti: 2026,
+        titulli: "Historia vazhdon",
+        pershkrimi: "Drita arrin në fazën me eliminim direkt të UEFA Conference League."
+    }
+];
+
+// Shfaqja dinamike e ngjarjeve
+const kronologjia = document.querySelector(".kronologjia");
+
+function shfaqNgjarjet(lista) {
+    kronologjia.innerHTML = lista.map(function(ngjarja) {
+        return `
+            <article class="ngjarja">
+                <span>${ngjarja.viti}</span>
+                <h3>${ngjarja.titulli}</h3>
+                <p>${ngjarja.pershkrimi}</p>
+            </article>
+        `;
+    }).join("");
+}
+
+shfaqNgjarjet(ngjarjet);

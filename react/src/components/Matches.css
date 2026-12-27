@@ -1,0 +1,32 @@
+#ndeshjet { text-align: center; }
+
+#ndeshjet ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+#ndeshjet li {
+  background: white;
+  border: 1px solid #dde3ef;
+  border-left: 5px solid #123e8c;
+  border-radius: 10px;
+  padding: 16px;
+  font-weight: bold;
+}
+
+#ndeshjet select {
+  background: white;
+  margin: 4px;
+  cursor: pointer;
+}
+
+#ndeshjet strong {
+  display: inline-block;
+  background: #123e8c;
+  color: white;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-size: 1.2rem;
+}

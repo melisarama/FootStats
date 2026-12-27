@@ -86,11 +86,13 @@ $(function () {
     rifreskoShiritin();
 
     // Butonat për lëvizjen e shiritit
-    $(".shirit-pas").on("click", function () {
+    $(".shirit-pas").on("click", function (event) {
+        event.preventDefault();
         levizShiritin("pas");
     });
 
-    $(".shirit-para").on("click", function () {
+    $(".shirit-para").on("click", function (event) {
+        event.preventDefault();
         levizShiritin("para");
     });
 

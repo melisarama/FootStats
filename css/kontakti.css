@@ -1,0 +1,120 @@
+/* Pjesa hyrëse e kontaktit */
+
+.hyrje-kontakti {
+    background: linear-gradient(135deg, #10182b, #123e8c);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hyrje-kontakti h1 {
+    font-size: 48px;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+}
+
+.hyrje-kontakti p {
+    font-size: 18px;
+    color: #dbe4f5;
+}
+
+/* Ndarja e përmbajtjes në dy kolona */
+
+.rrjeta-kontakti {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Informacionet dhe formulari */
+
+.informacionet-kontakti,
+.formulari-kontakti {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e1e6ef;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.informacionet-kontakti h2,
+.formulari-kontakti h2 {
+    color: #123e8c;
+    margin-top: 0;
+    border-bottom: 2px solid #123e8c;
+    padding-bottom: 12px;
+}
+
+.informacionet-kontakti h3 {
+    color: #123e8c;
+    margin-bottom: 5px;
+}
+
+.informacionet-kontakti p {
+    color: #69748a;
+    margin-top: 0;
+}
+
+/* Fushat e formularit */
+
+.formulari-kontakti form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulari-kontakti label {
+    font-weight: bold;
+}
+
+.formulari-kontakti input,
+.formulari-kontakti textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.formulari-kontakti textarea {
+    resize: vertical;
+}
+
+.formulari-kontakti input:focus,
+.formulari-kontakti textarea:focus {
+    outline: 2px solid #123e8c;
+    border-color: #123e8c;
+}
+
+/* Butoni për dërgimin e mesazhit */
+
+.formulari-kontakti button {
+    background: #123e8c;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.formulari-kontakti button:hover {
+    background: #10182b;
+}
+
+/* Përshtatja për telefona */
+
+@media (max-width: 768px) {
+    .rrjeta-kontakti {
+        grid-template-columns: 1fr;
+    }
+
+    .hyrje-kontakti h1 {
+        font-size: 34px;
+    }
+}
+     

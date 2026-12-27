@@ -15,10 +15,7 @@
 .drita-card { position: relative; display: block; overflow: hidden; width: 100%; padding: 0; border: 1px solid #dce5f0; border-radius: 14px; background: white; color: #102447; text-align: left; font: inherit; cursor: pointer; transition: transform .2s, box-shadow .2s; }
 .drita-card:hover { transform: translateY(-4px); box-shadow: 0 9px 22px #143e7720; }
 .drita-card:focus-visible, .drita-filters button:focus-visible, .drita-close:focus-visible { outline: 3px solid #1774d7; outline-offset: 3px; }
-.drita-photo { position: relative; display: grid; place-items: center; overflow: hidden; aspect-ratio: 4 / 3; background: linear-gradient(145deg, #e6f2ff, #bfd8f3); color: #39659a; }
-.drita-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 .drita-initials { font-size: 42px; font-weight: bold; }
-.drita-shirt-number { position: absolute; top: 12px; left: 12px; min-width: 40px; background: #0b3270; color: white; border-radius: 8px; padding: 8px; text-align: center; font-weight: bold; }
 .drita-card-text { display: block; padding: 16px; }
 .drita-card-text strong { display: block; font-size: 18px; margin-bottom: 6px; }
 .drita-card-text small { display: block; color: #566a85; font-size: 14px; }
@@ -29,7 +26,6 @@
 .drita-profile::backdrop { background: #071833b8; }
 .drita-profile form { margin: 0; }
 .drita-close { position: absolute; z-index: 2; top: 10px; right: 10px; border: 0; border-radius: 50%; width: 38px; height: 38px; background: white; color: #102447; font-size: 26px; cursor: pointer; }
-.drita-profile-photo { aspect-ratio: 2 / 1; }
 .drita-profile-content { padding: 25px; }
 .drita-profile h2 { margin: 0 0 18px; font-size: 30px; }
 .drita-profile h3 { margin: 22px 0 8px; }
@@ -42,15 +38,74 @@
 
 .drita-squad .drita-header { text-align: left; padding: 28px; }
 .drita-header p:last-child { color: white; }
-.drita-photo { background: repeating-linear-gradient(110deg, transparent 0 22px, #ffffff0c 22px 44px), linear-gradient(130deg,#183966,#185baf); color: white; }
-.drita-card .drita-shirt-number { background: white; color: #113c7a; }
 .drita-initials { letter-spacing: 2px; }
 .drita-squad .drita-card { height: 100%; }
 .drita-profile .drita-profile-content { text-align: left; }
-.drita-profile .drita-close { padding: 0; }
+.drita-profile .drita-close { padding: 0; z-index: 10; display: grid; place-items: center; width: 44px; height: 44px; line-height: 1; pointer-events: auto; touch-action: manipulation; }
 
-/* Fotot e skuadrës */
-.drita-photo img { object-position: 50% 18%; }
-.drita-profile-photo { aspect-ratio: 16 / 9; background: #112e54; }
-.drita-profile-photo img { object-fit: contain; object-position: center; }
-.drita-card .drita-shirt-number { top: auto; bottom: 8px; left: 8px; font-weight: bold; padding: 5px; min-width: 30px; }
+
+/* E njëjta kornizë për kartelën dhe profilin */
+.drita-photo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(125deg, #e3efff, #f4f8ff 55%, #d4e5fc);
+  color: #134784;
+  overflow: hidden;
+}
+.drita-profile-photo { height: clamp(168px, 32vh, 230px); aspect-ratio: auto; }
+.drita-portret, .drita-photo .drita-initials {
+  position: absolute;
+  height: 86%;
+  top: 7%; left: 50%; transform: translateX(-50%); width: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 0 0 3px white, 0 4px 14px #15376124;
+  display: grid;
+  place-items: center;
+}
+.drita-photo .drita-initials { color: white; background: #123f7e; }
+.drita-portret img {
+  position: absolute;
+  width: 100%;
+  height: 93%;
+  inset: auto 0 0;
+  object-fit: contain;
+  object-position: center bottom;
+  max-width: none;
+}
+/* Fotografitë vertikale */
+.drita-portret img[src$="ismajlgeci.png"],
+.drita-portret img[src$="dante.png"],
+.drita-portret img[src$="arthur.png"] {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* Oniks Grezda ka fotografi horizontale. */
+.drita-portret img[src$="grezda.jpg"] {
+  width: 470%;
+  height: auto;
+  left: -180%;
+  top: -20%;
+}
+.drita-card .drita-shirt-number {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  min-width: 28px;
+  padding: 5px 6px;
+  color: white;
+  background: #0b3270;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+}
+@media (max-width: 480px) {
+  .drita-card .drita-shirt-number { top: 4px; left: 4px; font-size: 11px; min-width: 20px; padding: 4px; }
+}

@@ -62,9 +62,12 @@
 
                     <label for="mesazhi">Mesazhi</label>
                     <textarea id="mesazhi" name="mesazhi" rows="5"
-                        placeholder="Shkruani mesazhin tuaj" required></textarea>
+    placeholder="Shkruani mesazhin tuaj" maxlength="500" required></textarea>
+
+<small id="numeruesi">0 / 500 karaktere</small>
 
                     <button type="submit">Dërgo mesazhin</button>
+                    <p id="njoftimi" aria-live="polite"></p>
                 </form>
             </div>
 
@@ -100,5 +103,6 @@
             <p>Futbolli ynë. Krenaria jonë.</p>
         </div>
     </footer>
+    <script src="../js/kontakti.js"></script>
 </body>
 </html>

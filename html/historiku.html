@@ -40,6 +40,7 @@
             <div class="container">
                 <h1>Historia jonë</h1>
                 <p>Që nga viti 1947 – Pasion, traditë dhe krenari.</p>
+                <p id="vitet-klubit"></p>
             </div>
         </section>
 
@@ -75,6 +76,13 @@
             <div class="container">
 
                 <h2>Rrugëtimi ndër vite</h2>
+                <label for="filtri">Filtro sipas periudhës:</label>
+
+<select id="filtri">
+    <option value="te-gjitha">Të gjitha ngjarjet</option>
+    <option value="para">Para vitit 2000</option>
+    <option value="pas">Nga viti 2000</option>
+</select>
 
                 <div class="kronologjia">
 
@@ -175,5 +183,9 @@
         </div>
     </footer>
 
+<button id="kthehu-lart" type="button" aria-label="Kthehu lart">↑</button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="../js/historiku.js"></script>
 </body>
 </html>

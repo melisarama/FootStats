@@ -60,3 +60,9 @@ filtri.addEventListener("change", function() {
         shfaqNgjarjet(ngjarjet);
     }
 });
+// Llogaritja e viteve te klubit
+const vitiAktual = new Date().getFullYear();
+const vitet = vitiAktual - 1947;
+
+document.getElementById("vitet-klubit").textContent =
+    vitet + " vite histori, traditë dhe krenari!";

@@ -1,0 +1,140 @@
+.seksioni-historiku {
+  padding: 80px 24px;
+  background: #f4f6fa;
+  color: #17233a;
+}
+
+.historiku-container {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.historiku-heading {
+  max-width: 650px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.historiku-nentitull {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #e30613;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.historiku-heading h2 {
+  margin: 0 0 12px;
+  color: #123e8c;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 800;
+}
+
+.historiku-heading p {
+  margin: 0;
+  color: #647084;
+  line-height: 1.7;
+}
+
+.historiku-filter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.historiku-filter label {
+  color: #344158;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.historiku-filter select {
+  min-width: 180px;
+  padding: 11px 14px;
+  border: 1px solid #d6deeb;
+  border-radius: 8px;
+  background: #fff;
+  color: #17233a;
+  font: inherit;
+  outline: none;
+}
+
+.historiku-filter select:focus {
+  border-color: #123e8c;
+  box-shadow: 0 0 0 3px rgba(18, 62, 140, .12);
+}
+
+.rrjeta-historiku {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.karte-historiku {
+  position: relative;
+  min-height: 155px;
+  padding: 24px;
+  overflow: hidden;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(16, 35, 68, .06);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.karte-historiku:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(16, 35, 68, .12);
+}
+
+.historiku-viti {
+  display: inline-block;
+  color: #123e8c;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.historiku-vije {
+  display: block;
+  width: 42px;
+  height: 4px;
+  margin: 12px 0 15px;
+  border-radius: 10px;
+  background: #e30613;
+}
+
+.karte-historiku h3 {
+  margin: 0;
+  color: #344158;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .rrjeta-historiku {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .seksioni-historiku {
+    padding: 58px 18px;
+  }
+
+  .rrjeta-historiku {
+    grid-template-columns: 1fr;
+  }
+
+  .historiku-filter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .historiku-filter select {
+    width: 100%;
+  }
+}

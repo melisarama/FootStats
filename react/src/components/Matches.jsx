@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import './Matches.css'
 
 const matches = ['Drita FC — KF Prishtina', 'Drita FC — FC Ballkani', 'Drita FC — KF Llapi']
 

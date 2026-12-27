@@ -157,3 +157,10 @@
     body { padding-bottom:65px; }
 }
 
+
+#kthehu-lart { display: none; position: fixed; bottom: 25px; right: 25px;
+    width: 45px; height: 45px; border: none; border-radius: 50%; background: #123e8c;
+    color: white; font-size: 25px; cursor: pointer; z-index: 1000; transition: background 0.3s;
+}
+
+#kthehu-lart:hover { background: #e30613;}
